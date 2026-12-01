@@ -20,6 +20,13 @@ I will grade the exam by assessing the fraction of questions you answered correc
 - If you score 80% or higher, you'll receive full credit
 - If you score at least 60% but less than 80%, you'll receive half credit
 
+## Exam Times
+
+Please plan to attend the exam that you're scheduled for.
+
+- MWF 10 AM section: Tuesday, 12/8, 2-4 PM
+- MWF 11 AM section: Monday, 12/7, 11 AM - 1 PM
+
 
 ## Tips
 
@@ -212,7 +219,7 @@ print(numbers[1:4])
 ```
 
 
-4. What is the output of the following program? Explain your answer.
+4. What is the output of the following program? Explain your answer. Tip: the loop is comparing items in the list against each other. Think about the starting value of `i` and which item it's being compared against, then think about how `i` changes on each iteration.
 ```
 a = [2, 10, 3, 9, 5, 8, 7, 7, 11]
 
@@ -268,7 +275,18 @@ word = 'hello'
 word[0] = 'j'
 ```
 
-3. What is the output of the following object-oriented program?
+3. Recall that a tuple stores a sequence of items. What is the difference between a tuple and a list?
+
+
+### Binary
+
+1. Convert the binary number `110011001` to its decimal counterpart.
+
+2. Convert the decimal number 75 to its binary representation.
+
+### Objects
+
+1. What is the output of the following object-oriented program?
 ```
 class Car:
     def __init__(self, new_make, new_model, new_year):
@@ -284,6 +302,6 @@ c = Car('Honda', 'Accord', 2006)
 print(c)
 ```
 
-4. Explain in one or two sentences how object-oriented programming applies the concepts of *encapsulation* and a *well-defined interface* to program design.
+2. Explain in one or two sentences how object-oriented programming applies the concepts of *encapsulation* and a *well-defined interface* to program design.
 
-5. Give an example of an application where the object-oriented approach is a natural fit.
+3. Give an example of an application where the object-oriented approach is a natural fit.
