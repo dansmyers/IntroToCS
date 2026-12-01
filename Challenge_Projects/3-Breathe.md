@@ -5,7 +5,7 @@
 *Landscape - Sagittarius, from the series Zodiac*, Yoshida Hodaka (1973). Via the [Portland Art Museum](http://portlandartmuseum.us/mwebcgi/mweb.exe?request=record;id=87633;type=101).
 
 
-## Friday, 12/11
+## Due Friday, 12/11 (last day of finals)
 
 ## Overview
 
